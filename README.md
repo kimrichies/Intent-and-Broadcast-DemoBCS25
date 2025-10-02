@@ -9,15 +9,15 @@ This project is designed as a practical, in-class demonstration tool for student
 
 This application provides hands-on examples of the following fundamental Android components:
 
-1.  [cite_start]**Explicit Intents**: Starting a specific, known `Activity` within the same application.
+1.  **Explicit Intents**: Starting a specific, known `Activity` within the same application.
 2.  **Implicit Intents**:
-    * [cite_start]Triggering a common action (`ACTION_VIEW`) and letting the Android system find a suitable app (e.g., a web browser) to handle the request.
+    * Triggering a common action (`ACTION_VIEW`) and letting the Android system find a suitable app (e.g., a web browser) to handle the request.
     * Using the `ACTION_SEND` intent with an app chooser to share data with other applications on the device.
-3.  [cite_start]**Passing Data with Intents**: Using `putExtra()` to send data from one `Activity` to another.
+3.  **Passing Data with Intents**: Using `putExtra()` to send data from one `Activity` to another.
 4.  **Receiving Data from Intents**: Using `getExtras()` to retrieve data in the receiving `Activity`.
-5.  [cite_start]**Sending Custom Broadcasts**: Using `sendBroadcast()` to dispatch a custom, app-specific event.
-6.  [cite_start]**Dynamic Broadcast Receivers**: Registering a `BroadcastReceiver` in code to listen for events only while the application is active.
-7.  [cite_start]**Static Broadcast Receivers**: Declaring a `BroadcastReceiver` in the `AndroidManifest.xml` to listen for system-wide events (like power connection changes) even when the app is not running.
+5.  **Sending Custom Broadcasts**: Using `sendBroadcast()` to dispatch a custom, app-specific event.
+6.  **Dynamic Broadcast Receivers**: Registering a `BroadcastReceiver` in code to listen for events only while the application is active.
+7.  **Static Broadcast Receivers**: Declaring a `BroadcastReceiver` in the `AndroidManifest.xml` to listen for system-wide events (like power connection changes) even when the app is not running.
 
 ## ✨ Features
 
@@ -51,7 +51,7 @@ A quick overview of the key files in this project:
 | File                          | Role                                                                                        |
 | ----------------------------- | ------------------------------------------------------------------------------------------- |
 | `MainActivity.java`           | The main screen. Contains all the buttons and logic for sending Intents and Broadcasts.     |
-| `SecondActivity.java`         | The destination for explicit intents. Displays data received via Intent extras.            |
+| `activity_second.java`         | The destination for explicit intents. Displays data received via Intent extras.            |
 | `CustomBroadcastReceiver.java`| A receiver registered **dynamically** in `MainActivity` to listen for custom broadcasts.    |
 | `SystemBroadcastReceiver.java`| A receiver registered **statically** in the manifest to listen for system power events.     |
 | `AndroidManifest.xml`         | Declares all activities and the static `SystemBroadcastReceiver` with its `intent-filter`.  |
